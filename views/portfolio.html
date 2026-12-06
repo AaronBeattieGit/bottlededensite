@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <!-- include:head -->
+  <title>Portfolio · {{siteName}}</title>
+  <meta name="description" content="Past terrarium commissions and market pieces by {{siteName}}: jars, cloches, bottle gardens and more.">
+  <script src="/js/portfolio.js" defer></script>
+</head>
+<body>
+  <!-- include:header -->
+
+  <main id="main">
+    <section class="page-hero">
+      <img class="page-hero__sprig" src="/img/sprig.svg" alt="">
+      <div class="container">
+        <p class="eyebrow">Portfolio</p>
+        <h1>Past little worlds</h1>
+        <p class="lead">A few of my favourite pieces: commissions for homes and offices, one-offs from the market table, and workshop makes. Tap any of them for a closer look.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="gallery-heading">
+      <div class="container">
+        <h2 id="gallery-heading" class="visually-hidden">Gallery</h2>
+        <div class="filters" role="group" aria-label="Filter pieces" id="portfolio-filters"></div>
+        <div id="gallery" class="gallery" aria-live="polite">
+          <p class="loading">Unpacking the jars…</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--linen">
+      <div class="container center">
+        <p class="eyebrow">Like what you see?</p>
+        <h2>Let’s make one for you</h2>
+        <p class="lead">Every commission is made from scratch to suit your space, style and budget.</p>
+        <a class="btn btn--clay mt-2" href="/contact?type=commission">Start a commission</a>
+      </div>
+    </section>
+
+    <dialog class="lightbox" id="lightbox" aria-labelledby="lightbox-title">
+      <div class="lightbox__inner">
+        <button class="icon-btn lightbox__close" type="button" aria-label="Close" data-close>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+        <img id="lightbox-img" src="" alt="">
+        <div class="lightbox__caption">
+          <span class="tag" id="lightbox-tag"></span>
+          <h3 id="lightbox-title"></h3>
+          <p id="lightbox-desc"></p>
+        </div>
+      </div>
+    </dialog>
+  </main>
+
+  <!-- include:footer -->
+</body>
+</html>

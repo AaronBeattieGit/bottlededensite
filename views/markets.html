@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <!-- include:head -->
+  <title>Where I’ll be · Makers markets · {{siteName}}</title>
+  <meta name="description" content="Find {{siteName}} at makers markets and craft fairs around the North East. See the calendar of upcoming dates.">
+  <script src="/js/markets.js" defer></script>
+</head>
+<body>
+  <!-- include:header -->
+
+  <main id="main">
+    <section class="page-hero">
+      <img class="page-hero__sprig" src="/img/sprig.svg" alt="">
+      <div class="container">
+        <p class="eyebrow">Where I’ll be</p>
+        <h1>Find me at a market</h1>
+        <p class="lead">I take a table of terrariums and keyrings to makers markets and craft fairs around the North East. Come and have a look, have a chat, or pick up something you’ve ordered.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container markets-layout">
+        <div class="calendar" id="calendar">
+          <div class="calendar__head">
+            <button class="icon-btn" type="button" data-cal="prev" aria-label="Previous month">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+            </button>
+            <h2 class="calendar__title" id="cal-title" aria-live="polite">&nbsp;</h2>
+            <button class="icon-btn" type="button" data-cal="next" aria-label="Next month">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+            </button>
+          </div>
+          <div class="calendar__grid" id="cal-grid"></div>
+          <div class="calendar__foot">
+            <span class="legend"><span class="legend__swatch"></span> Market day (tap for details)</span>
+            <button class="link-btn" type="button" data-cal="today">Back to this month</button>
+          </div>
+        </div>
+
+        <aside class="upcoming" aria-labelledby="upcoming-heading">
+          <h2 id="upcoming-heading">Coming up</h2>
+          <div id="upcoming" aria-live="polite">
+            <p class="loading">Checking the calendar…</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section--linen">
+      <div class="container center">
+        <p class="eyebrow">Running a market?</p>
+        <h2>I’d love to come along</h2>
+        <p class="lead">If you organise a makers market or craft fair in the North East and have a spare table, please get in touch.</p>
+        <a class="btn mt-2" href="/contact?type=other">Get in touch</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- include:footer -->
+</body>
+</html>

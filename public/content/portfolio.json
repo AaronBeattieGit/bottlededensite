@@ -1,0 +1,38 @@
+[
+  {
+    "title": "The Woodland Jar",
+    "image": "/img/terrarium-hero.svg",
+    "category": "Commission",
+    "description": "A large cork-topped jar planted with ferns, cushion moss and toadstools, made as a housewarming gift in Hexham."
+  },
+  {
+    "title": "Autumn Cloche",
+    "image": "/img/terrarium-cloche.svg",
+    "category": "Market piece",
+    "description": "Golden mushrooms and a lichen branch under a glass dome on an oak base."
+  },
+  {
+    "title": "Sunny Succulent Bowl",
+    "image": "/img/terrarium-bowl.svg",
+    "category": "Commission",
+    "description": "An open bowl of layered sands and succulents for a bright windowsill in Durham."
+  },
+  {
+    "title": "Bottle Garden",
+    "image": "/img/terrarium-bottle.svg",
+    "category": "Workshop",
+    "description": "A big demijohn garden planted through the neck with long tweezers. It needs watering about twice a year."
+  },
+  {
+    "title": "Brass Geometric",
+    "image": "/img/terrarium-geometric.svg",
+    "category": "Commission",
+    "description": "A modern brass-framed terrarium for an office reception in Newcastle."
+  },
+  {
+    "title": "Hanging Teardrop",
+    "image": "/img/terrarium-teardrop.svg",
+    "category": "Market piece",
+    "description": "A little hanging world of moss and flowers, strung on natural twine."
+  }
+]

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <!-- include:head -->
+  <title>Shop terrarium keyrings · {{siteName}}</title>
+  <meta name="description" content="Handmade terrarium keyrings with real moss, ferns, flowers and sand, sealed in little glass orbs.">
+  <script src="/js/shop.js" defer></script>
+</head>
+<body>
+  <!-- include:header -->
+
+  <main id="main">
+    <section class="page-hero">
+      <img class="page-hero__sprig" src="/img/sprig.svg" alt="">
+      <div class="container">
+        <p class="eyebrow">The shop</p>
+        <h1>Terrarium keyrings</h1>
+        <p class="lead">Small glass orbs, each with its own tiny landscape inside. Every keyring is handmade, so yours will be a little different from the photo, and that’s part of the charm.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="products-heading">
+      <div class="container">
+        <h2 id="products-heading" class="visually-hidden">Keyrings</h2>
+        <div class="notice">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#35543a" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="M4 7l8 6 8-6"/></svg>
+          <p><strong>How ordering works:</strong> pick the keyring you’d like and press <em>Enquire to order</em>. I’ll reply with the total and postage, or we can arrange collection at one of my <a href="/markets">upcoming markets</a>.</p>
+        </div>
+
+        <div class="filters" role="group" aria-label="Filter keyrings">
+          <button class="chip" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="chip" type="button" data-filter="available" aria-pressed="false">In stock</button>
+          <button class="chip" type="button" data-filter="sold-out" aria-pressed="false">Sold out</button>
+        </div>
+
+        <div id="products" class="product-grid" aria-live="polite">
+          <p class="loading">Gathering the keyrings…</p>
+        </div>
+
+        <div class="empty mt-2">
+          <span class="hand">Want something special?</span>
+          Custom keyrings in your favourite colours or with a special keepsake inside are always welcome.
+          <p class="mt-2"><a class="btn btn--clay" href="/contact?type=keyring">Ask about a custom keyring</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- include:footer -->
+</body>
+</html>

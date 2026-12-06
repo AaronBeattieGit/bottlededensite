@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <!-- include:head -->
+  <title>Contact &amp; commissions · {{siteName}}</title>
+  <meta name="description" content="Commission a handmade terrarium anywhere in the North East, or get in touch about keyrings and markets.">
+  <script src="/js/contact.js" defer></script>
+</head>
+<body>
+  <!-- include:header -->
+
+  <main id="main">
+    <section class="page-hero">
+      <img class="page-hero__sprig" src="/img/sprig.svg" alt="">
+      <div class="container">
+        <p class="eyebrow">Contact &amp; commissions</p>
+        <h1>Let’s grow something together</h1>
+        <p class="lead">Would you like a terrarium made just for you? I take commissions across the North East, for gifts, homes, weddings and offices. You can also use this form to order a keyring or just say hello.</p>
+      </div>
+    </section>
+
+    <section class="section section--linen" aria-labelledby="how-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">How commissions work</p>
+          <h2 id="how-heading">From first chat to your windowsill</h2>
+        </div>
+        <ol class="steps">
+          <li>
+            <h3>Tell me your idea</h3>
+            <p>Use the form below to tell me about the space, the size you’d like, colours, and anything special you want included.</p>
+          </li>
+          <li>
+            <h3>We plan it together</h3>
+            <p>I’ll reply within a few days with ideas, a vessel suggestion and a price. There’s no obligation.</p>
+          </li>
+          <li>
+            <h3>I build your world</h3>
+            <p>I plant it by hand and send photos along the way. Most pieces take two to three weeks.</p>
+          </li>
+          <li>
+            <h3>Delivery or collection</h3>
+            <p>I can deliver by hand within the North East, or you can collect it from me or at a market.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="form-heading">
+      <div class="container contact-layout">
+        <div>
+          <p class="eyebrow">Get in touch</p>
+          <h2 id="form-heading">Send me a message</h2>
+          <p>I read every message myself and usually reply within two or three days. Busy market weekends can take a little longer.</p>
+
+          <div class="area-map">
+            <svg viewBox="0 0 260 300" role="img" aria-labelledby="map-title">
+              <title id="map-title">Simple map of the North East area I cover</title>
+              <path d="M128 12 Q150 30 162 58 Q176 86 186 110 Q200 138 204 162 Q214 190 230 214 Q240 232 236 252 Q220 270 196 266 Q170 262 152 276 Q128 290 104 278 Q84 266 70 246 Q56 224 46 200 Q34 176 40 150 Q46 124 62 104 Q78 80 92 58 Q106 30 128 12 Z" fill="#e1e6d2" stroke="#7d9a46" stroke-width="3" stroke-dasharray="6 5"/>
+              <path d="M186 110 Q200 138 204 162 Q214 190 230 214 Q240 232 236 252" stroke="#9fc1c9" stroke-width="7" fill="none" stroke-linecap="round" opacity="0.7"/>
+              <g fill="#b2704f">
+                <circle cx="128" cy="32" r="5"/><circle cx="150" cy="80" r="5"/><circle cx="104" cy="150" r="5"/><circle cx="160" cy="150" r="7"/><circle cx="186" cy="168" r="5"/><circle cx="160" cy="196" r="5"/><circle cx="206" cy="222" r="5"/><circle cx="162" cy="246" r="5"/>
+              </g>
+              <g font-family="Nunito, sans-serif" font-size="12" font-weight="700" fill="#263a2b">
+                <text x="138" y="36">Berwick</text>
+                <text x="140" y="84" text-anchor="end">Alnwick</text>
+                <text x="104" y="170" text-anchor="middle">Hexham</text>
+                <text x="160" y="134" text-anchor="middle">Newcastle</text>
+                <text x="194" y="172">Sunderland</text>
+                <text x="150" y="200" text-anchor="end">Durham</text>
+                <text x="198" y="214" text-anchor="end">Middlesbrough</text>
+                <text x="152" y="250" text-anchor="end">Darlington</text>
+              </g>
+            </svg>
+            <p>I cover <strong>{{area}}</strong>. If you’re just outside, ask anyway!</p>
+          </div>
+
+          <ul class="contact-links">
+            <li>
+              <a href="mailto:{{email}}">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="M4 7l8 6 8-6"/></svg>
+                {{email}}
+              </a>
+            </li>
+            <li>
+              <a href="{{instagram}}" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor"/></svg>
+                Follow along on Instagram
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="form-card" id="form-card">
+          <form id="contact-form" novalidate>
+            <div class="form-grid">
+              <fieldset class="field full">
+                <legend>What’s it about?</legend>
+                <div class="radio-pills">
+                  <label><input type="radio" name="type" value="commission" checked><span>A commission</span></label>
+                  <label><input type="radio" name="type" value="keyring"><span>Ordering a keyring</span></label>
+                  <label><input type="radio" name="type" value="other"><span>Something else</span></label>
+                </div>
+              </fieldset>
+
+              <div class="field">
+                <label for="name">Your name</label>
+                <input id="name" name="name" type="text" autocomplete="name" required maxlength="100">
+              </div>
+              <div class="field">
+                <label for="email">Email address</label>
+                <input id="email" name="email" type="email" autocomplete="email" required maxlength="200">
+              </div>
+              <div class="field">
+                <label for="phone">Phone <span class="optional">(optional)</span></label>
+                <input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="40">
+              </div>
+              <div class="field">
+                <label for="town">Town or area</label>
+                <input id="town" name="town" type="text" autocomplete="address-level2" maxlength="80" placeholder="e.g. Whitley Bay">
+              </div>
+
+              <div class="field" data-show-for="keyring">
+                <label for="product">Which keyring?</label>
+                <select id="product" name="product">
+                  <option value="">Not sure yet / custom</option>
+                </select>
+              </div>
+
+              <div class="field" data-show-for="commission">
+                <label for="size">Rough size</label>
+                <select id="size" name="size">
+                  <option value="">Not sure yet</option>
+                  <option>Small (fits in your hand)</option>
+                  <option>Medium (shelf or desk)</option>
+                  <option>Large (statement piece)</option>
+                  <option>Lots of little ones (event / favours)</option>
+                </select>
+              </div>
+              <div class="field" data-show-for="commission">
+                <label for="budget">Budget <span class="optional">(optional)</span></label>
+                <select id="budget" name="budget">
+                  <option value="">Prefer not to say</option>
+                  <option>Under £40</option>
+                  <option>£40 – £80</option>
+                  <option>£80 – £150</option>
+                  <option>£150+</option>
+                </select>
+              </div>
+
+              <div class="field full">
+                <label for="message">Your message</label>
+                <textarea id="message" name="message" required maxlength="3000" placeholder="Tell me a little about what you have in mind: the occasion, where it’ll live, favourite colours or plants…"></textarea>
+              </div>
+
+              <div class="honeypot" aria-hidden="true">
+                <label for="website">Leave this empty</label>
+                <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button class="btn" type="submit">Send message</button>
+              <p class="form-status" id="form-status" role="status"></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- include:footer -->
+</body>
+</html>

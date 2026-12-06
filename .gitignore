@@ -1,0 +1,9 @@
+node_modules/
+
+# Live data: market dates, portfolio, uploaded photos and messages.
+# This lives on the server (DATA_DIR) and should be backed up there, not in git.
+data/
+*.tmp
+
+# Local preview settings
+.claude/

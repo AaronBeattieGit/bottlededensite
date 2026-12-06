@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <!-- include:head -->
+  <meta name="robots" content="noindex, nofollow">
+  <title>Admin · {{siteName}}</title>
+  <script src="/js/admin.js" defer></script>
+</head>
+<body>
+  <!-- include:header -->
+
+  <main id="main" class="admin-wrap">
+    <div class="container">
+
+      <!-- Login -->
+      <section id="login-view" hidden>
+        <div class="form-card login-card">
+          <img src="/img/logo-small.webp" alt="" width="133" height="160" class="login-logo">
+          <h1>Admin</h1>
+          <p>Log in to update the markets calendar and read messages.</p>
+          <form id="login-form">
+            <div class="field">
+              <label for="password">Password</label>
+              <input id="password" name="password" type="password" autocomplete="current-password" required>
+            </div>
+            <button class="btn" type="submit">Log in</button>
+            <p class="form-status form-status--error" id="login-status" role="alert"></p>
+          </form>
+        </div>
+      </section>
+
+      <!-- Dashboard -->
+      <section id="admin-view" hidden>
+        <div class="admin-bar">
+          <h1>Admin</h1>
+          <button class="btn btn--ghost btn--small" type="button" id="logout">Log out</button>
+        </div>
+
+        <div class="tabs" role="tablist">
+          <button class="tab" role="tab" id="tab-markets" aria-controls="panel-markets" aria-selected="true">Markets calendar</button>
+          <button class="tab" role="tab" id="tab-portfolio" aria-controls="panel-portfolio" aria-selected="false">Portfolio</button>
+          <button class="tab" role="tab" id="tab-messages" aria-controls="panel-messages" aria-selected="false">Messages <span class="count" id="unread-count" hidden>0</span></button>
+        </div>
+
+        <!-- Markets -->
+        <div id="panel-markets" role="tabpanel" aria-labelledby="tab-markets">
+          <div class="admin-grid">
+            <div class="form-card">
+              <h2 id="market-form-title">Add a market</h2>
+              <form id="market-form" novalidate>
+                <input type="hidden" name="id">
+                <div class="form-grid">
+                  <div class="field full">
+                    <label for="m-title">Market name</label>
+                    <input id="m-title" name="title" type="text" required maxlength="120" placeholder="e.g. Tynemouth Market">
+                  </div>
+                  <div class="field">
+                    <label for="m-date">Date</label>
+                    <input id="m-date" name="date" type="date" required>
+                  </div>
+                  <div class="field">
+                    <label for="m-endDate">Last day <span class="optional">(multi-day)</span></label>
+                    <input id="m-endDate" name="endDate" type="date">
+                  </div>
+                  <div class="field">
+                    <label for="m-startTime">Starts <span class="optional">(optional)</span></label>
+                    <input id="m-startTime" name="startTime" type="time">
+                  </div>
+                  <div class="field">
+                    <label for="m-endTime">Finishes <span class="optional">(optional)</span></label>
+                    <input id="m-endTime" name="endTime" type="time">
+                  </div>
+                  <div class="field">
+                    <label for="m-venue">Venue</label>
+                    <input id="m-venue" name="venue" type="text" maxlength="120" placeholder="e.g. Tynemouth Metro Station">
+                  </div>
+                  <div class="field">
+                    <label for="m-town">Town</label>
+                    <input id="m-town" name="town" type="text" maxlength="80" placeholder="e.g. Tynemouth">
+                  </div>
+                  <div class="field full">
+                    <label for="m-link">Link to event page <span class="optional">(optional)</span></label>
+                    <input id="m-link" name="link" type="url" maxlength="300" placeholder="https://…">
+                  </div>
+                  <div class="field full">
+                    <label for="m-notes">Notes for visitors <span class="optional">(optional)</span></label>
+                    <textarea id="m-notes" name="notes" maxlength="600" placeholder="e.g. Find me inside near the café. Bringing the new bluebell keyrings!"></textarea>
+                  </div>
+                </div>
+                <div class="form-actions">
+                  <button class="btn" type="submit" id="market-submit">Add to calendar</button>
+                  <button class="btn btn--ghost" type="button" id="market-cancel" hidden>Cancel editing</button>
+                  <p class="form-status form-status--error" id="market-status" role="alert"></p>
+                </div>
+              </form>
+            </div>
+
+            <div>
+              <h2 class="admin-section-title">Upcoming</h2>
+              <ul class="admin-list" id="admin-upcoming"></ul>
+              <h2 class="admin-section-title">Past</h2>
+              <ul class="admin-list" id="admin-past"></ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Portfolio -->
+        <div id="panel-portfolio" role="tabpanel" aria-labelledby="tab-portfolio" hidden>
+          <div class="admin-grid">
+            <div class="form-card">
+              <h2 id="piece-form-title">Add a portfolio piece</h2>
+              <form id="piece-form" novalidate>
+                <input type="hidden" name="id">
+                <div class="form-grid">
+                  <div class="field full">
+                    <label for="p-photo">Photo</label>
+                    <div class="photo-picker">
+                      <img id="p-preview" class="photo-picker__preview" alt="" hidden>
+                      <div class="photo-picker__empty" id="p-empty">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="9" cy="10.5" r="1.8"/><path d="M21 16l-5-5-8 8"/></svg>
+                        No photo chosen yet
+                      </div>
+                      <input id="p-photo" name="photo" type="file" accept="image/jpeg,image/png,image/webp,image/*">
+                    </div>
+                    <p class="hint">Photos from your phone are fine. They’re shrunk to a web-friendly size before uploading, and hidden location info is removed.</p>
+                  </div>
+                  <div class="field full">
+                    <label for="p-title">Title</label>
+                    <input id="p-title" name="title" type="text" required maxlength="100" placeholder="e.g. The Woodland Jar">
+                  </div>
+                  <div class="field full">
+                    <label for="p-category">Category <span class="optional">(optional)</span></label>
+                    <input id="p-category" name="category" type="text" maxlength="40" list="p-categories" placeholder="e.g. Commission">
+                    <datalist id="p-categories"></datalist>
+                    <p class="hint">Categories become the filter buttons on the portfolio page.</p>
+                  </div>
+                  <div class="field full">
+                    <label for="p-description">Description <span class="optional">(optional)</span></label>
+                    <textarea id="p-description" name="description" maxlength="600" placeholder="e.g. A large cork-topped jar of ferns and moss, made as a housewarming gift in Hexham."></textarea>
+                  </div>
+                </div>
+                <div class="form-actions">
+                  <button class="btn" type="submit" id="piece-submit">Add to portfolio</button>
+                  <button class="btn btn--ghost" type="button" id="piece-cancel" hidden>Cancel editing</button>
+                  <p class="form-status form-status--error" id="piece-status" role="alert"></p>
+                </div>
+              </form>
+            </div>
+
+            <div>
+              <h2 class="admin-section-title">On the portfolio page <span class="optional">(top to bottom)</span></h2>
+              <ul class="admin-list" id="admin-portfolio"></ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Messages -->
+        <div id="panel-messages" role="tabpanel" aria-labelledby="tab-messages" hidden>
+          <ul class="admin-list" id="messages"></ul>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

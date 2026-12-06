@@ -1,0 +1,46 @@
+[
+  {
+    "name": "Toadstool Hollow",
+    "price": 14,
+    "image": "/img/keyring-toadstool.svg",
+    "description": "A cushion of real preserved moss with a tiny red-capped toadstool. A little bit of woodland for your keys.",
+    "status": "available",
+    "badge": "Bestseller"
+  },
+  {
+    "name": "Fern Glade",
+    "price": 14,
+    "image": "/img/keyring-fern.svg",
+    "description": "Curling preserved fern fronds and a smooth river stone, sealed in a glass orb with a brass cap.",
+    "status": "available"
+  },
+  {
+    "name": "Desert Rose",
+    "price": 12,
+    "image": "/img/keyring-succulent.svg",
+    "description": "A tiny clay succulent on layered sand and pebbles. Warm, sunny and completely unkillable.",
+    "status": "available"
+  },
+  {
+    "name": "Bluebell Wood",
+    "price": 15,
+    "image": "/img/keyring-bluebell.svg",
+    "description": "Dried meadow flowers and springy moss, inspired by spring walks along the Tyne.",
+    "status": "available",
+    "badge": "New"
+  },
+  {
+    "name": "Seaham Shore",
+    "price": 15,
+    "image": "/img/keyring-seashore.svg",
+    "description": "Golden sand, a wee shell and sea grass, a tiny piece of the Durham coast to carry about.",
+    "status": "sold-out"
+  },
+  {
+    "name": "Lichen & Twig",
+    "price": 13,
+    "image": "/img/keyring-woodland.svg",
+    "description": "A lichen-covered twig, moss balls and a golden mushroom. Each one is a little different.",
+    "status": "available"
+  }
+]
